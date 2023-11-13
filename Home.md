@@ -9,3 +9,9 @@ Here is my text.
 ### Heading 3
 
 Welcome to the writing-samples wiki!
+
+
+| Information Type | Information|
+---|---
+| Concept | Use it to answer the question "What is this? |
+| Task | Use it to answer the question "How to do this? | 
